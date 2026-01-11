@@ -9,7 +9,7 @@ export default function About() {
     const otherNames = ["Ririlily", "Riri-chan"]
 
     const favorites = [
-        { label: "Ramen", emoji: "🍜" },
+        { label: "Udon", emoji: "🍜" },
         { label: "Ice Cream", emoji: "🍨" },
         { label: "Chocolate", emoji: "🍫" },
         { label: "Beach Vibes", emoji: "🏖️" },
@@ -92,7 +92,7 @@ export default function About() {
                         transition={{ duration: 0.6, delay: 0.2 }}
                         className="text-lg leading-relaxed text-white/85"
                     >
-                        Hey! I&apos;m <span className="text-neon-pink font-semibold">Ririlily</span>, though most people just call me <span className="text-neon-pink font-semibold">{nickname}</span>. I&apos;m a total anime lover 💕 who can&apos;t resist a bowl of warm ramen or a sweet treat. Whether I&apos;m soaking up beach vibes or getting lost in nature, I&apos;m always looking for that next spark of inspiration. <span className="text-neon-pink font-semibold text-white/90 italic">Rilyverse</span> is my creative sanctuary where I share my journey and cozy vibes with all of you. Let&apos;s make some magic together! 🐰
+                        Hey! I&apos;m <span className="text-neon-pink font-semibold">Ririlily</span>, though most people just call me <span className="text-neon-pink font-semibold">{nickname}</span>. I&apos;m a total anime lover 💕 who can&apos;t resist a bowl of warm Udon or a sweet treat. Whether I&apos;m soaking up beach vibes or getting lost in nature, I&apos;m always looking for that next spark of inspiration. <span className="text-neon-pink font-semibold text-white/90 italic">Rilyverse</span> is my creative sanctuary where I share my journey and cozy vibes with all of you. Let&apos;s make some magic together! 🐰
                     </motion.p>
 
                     {/* Nickname Chips */}
